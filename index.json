@@ -26,7 +26,7 @@
     "iq": 0,
     "awabodaya": 0,
     "topic-1795878222701840-789509": 0,
-    "topic-1795891502432761-517761": 14
+    "topic-1795891502432761-517761": 50
   },
   "questionFiles": [
     {
@@ -37,7 +37,7 @@
     {
       "topicId": "topic-1795891502432761-517761",
       "path": "topics/topic-1795891502432761-517761.json",
-      "questionCount": 14
+      "questionCount": 50
     }
   ]
 }
