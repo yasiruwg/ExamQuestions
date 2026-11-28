@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "topicId": "reading",
+  "questions": [
+    {
+      "id": "sample-3",
+      "topicId": "reading",
+      "type": "reveal",
+      "question": "පහත වාක්‍යය කියවන්න.\n\nනිමල් සෑම දිනකම උදෑසන පොතක් කියවයි.\n\nනිමල් පොතක් කියවන්නේ කවදාද?",
+      "answer": "නිමල් සෑම දිනකම උදෑසන පොතක් කියවයි.",
+      "order": 2
+    }
+  ]
+}

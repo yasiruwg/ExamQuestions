@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 2,
+  "topics": [
+    {
+      "id": "iq",
+      "name": "IQ",
+      "parentId": null
+    },
+    {
+      "id": "awabodaya",
+      "name": "අවබෝධය",
+      "parentId": null
+    },
+    {
+      "id": "patterns",
+      "name": "සංඛ්‍යා රටා",
+      "parentId": "iq"
+    },
+    {
+      "id": "simple-patterns",
+      "name": "සරල රටා",
+      "parentId": "patterns"
+    },
+    {
+      "id": "reading",
+      "name": "කියවීම හා අවබෝධය",
+      "parentId": "awabodaya"
+    }
+  ],
+  "questionCounts": {
+    "iq": 0,
+    "awabodaya": 0,
+    "patterns": 0,
+    "simple-patterns": 2,
+    "reading": 1
+  },
+  "questionFiles": [
+    {
+      "topicId": "patterns",
+      "path": "topics/patterns.json",
+      "questionCount": 2
+    },
+    {
+      "topicId": "reading",
+      "path": "topics/reading.json",
+      "questionCount": 1
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "topicId": "patterns",
+  "questions": [
+    {
+      "id": "sample-1",
+      "topicId": "simple-patterns",
+      "type": "mcq",
+      "question": "2, 4, 6, 8, ... ඊළඟ සංඛ්‍යාව කුමක්ද?",
+      "options": [
+        "9",
+        "10",
+        "12",
+        "16"
+      ],
+      "correctIndex": 1,
+      "explanation": "සෑම වරකම 2 බැගින් වැඩි වේ.",
+      "order": 0
+    },
+    {
+      "id": "sample-2",
+      "topicId": "simple-patterns",
+      "type": "mcq",
+      "question": "3, 6, 12, 24, ... ඊළඟ සංඛ්‍යාව කුමක්ද?",
+      "options": [
+        "27",
+        "36",
+        "48"
+      ],
+      "correctIndex": 2,
+      "explanation": "සෑම සංඛ්‍යාවක්ම පෙර සංඛ්‍යාව මෙන් දෙගුණයකි.",
+      "order": 1
+    }
+  ]
+}
