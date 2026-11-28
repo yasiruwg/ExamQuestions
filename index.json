@@ -12,38 +12,32 @@
       "parentId": null
     },
     {
-      "id": "patterns",
-      "name": "සංඛ්‍යා රටා",
+      "id": "topic-1795878222701840-789509",
+      "name": "උපන්‍යාසය",
       "parentId": "iq"
     },
     {
-      "id": "simple-patterns",
-      "name": "සරල රටා",
-      "parentId": "patterns"
-    },
-    {
-      "id": "reading",
-      "name": "කියවීම හා අවබෝධය",
+      "id": "topic-1795891502432761-517761",
+      "name": "දී ඇති පද වලට අර්ථ විවරණ සැපයීම",
       "parentId": "awabodaya"
     }
   ],
   "questionCounts": {
     "iq": 0,
     "awabodaya": 0,
-    "patterns": 0,
-    "simple-patterns": 2,
-    "reading": 1
+    "topic-1795878222701840-789509": 0,
+    "topic-1795891502432761-517761": 14
   },
   "questionFiles": [
     {
-      "topicId": "patterns",
-      "path": "topics/patterns.json",
-      "questionCount": 2
+      "topicId": "topic-1795878222701840-789509",
+      "path": "topics/topic-1795878222701840-789509.json",
+      "questionCount": 0
     },
     {
-      "topicId": "reading",
-      "path": "topics/reading.json",
-      "questionCount": 1
+      "topicId": "topic-1795891502432761-517761",
+      "path": "topics/topic-1795891502432761-517761.json",
+      "questionCount": 14
     }
   ]
 }
